@@ -1,5 +1,9 @@
 # Welcome to the RadxaZero Experiments wiki!
 This is mainly for my reference, to put instructions all in one place until the wiki is fleshed out. Some useful links (that I've grabbed bits from):
+- Radxa Dev guide: https://github.com/radxa/documentation/tree/master/rs102
+- https://forum.radxa.com/t/introduce-the-radxa-zero/6550/145
+- eMMC AML Flash Tool instructions: https://wiki.radxa.com/Zero/install/eMMC_aml_tool
+- Official firmware & boot loaders: https://dl.radxa.com/zero/
 
 Credit also is due to the following people and the instructions & advice they have shared on the [Radxa Forum](https://forum.radxa.com/c/zero) and [Discord](https://rock.sh/go).
 
