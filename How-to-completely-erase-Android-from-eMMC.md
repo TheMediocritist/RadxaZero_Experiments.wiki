@@ -1,6 +1,5 @@
- How to completely erase Android from eMMC
-
-Hold the USB Boot button and connect Zero to Linux PC.
+1] Hold the USB Boot button and connect Zero to Linux PC.
+2] Release the USB Boot button.
 
 lsusb should show the followling VID/PID:
 ```
@@ -8,19 +7,19 @@ Bus 002 Device 030: ID 1b8e:c003 Amlogic, Inc. GX-CHIP
 ```
 This means the Zero is in USB Boot mode
 
-Use pyamlboot to load the fastboot loader from USB
+We use pyamlboot to load the fastboot loader on the Radxa Zero over USB cable. pyamlboot is a tool by @superna9999 for Amlogic USB Boot. 
 
-pyamlboot is a tool by @superna9999 for Amlogic USB Boot. To install it:
-
-Install pyamlboot tool
+3] Install pyamlboot tool
 ```
 pip3 install pyamlboot
 ```
-pip3 install pyamlboot
 
-Download the prebuilt fastboot loader:
+4] Download the prebuilt fastboot loader:
 ```
 wget https://dl.radxa.com/zero/images/loader/rz-fastboot-loader.bin
+```
+5] Load fastboot:
+```
 boot-g12.py rz-fastboot-loader.bin
 ```
 It should output
@@ -48,24 +47,25 @@ AMLC dataSize=1406320, offset=81920, seq=6...
 [DONE]
 [BL2 END]
 ```
-Now the Zero is in fastboot mode.
+Now the Zero is in fastboot mode. You can check this using lsusb. If the Zero is in fastboot mode it will appear as 'Google Inc. USB download gadget.
+
 ```
 lsusb
 Bus 002 Device 032: ID 18d1:fada Google Inc. USB download gadget  Serial: AMLG12A-RADXA-ZERO
 ```
-Use fastboot to erase the eMMC
+6] Use fastboot to erase the eMMC
 ```
-$ fastboot devices
+fastboot devices
 AMLG12A-RADXA-ZERO	fastboot
-$ fastboot erase bootloader
+fastboot erase bootloader
 Erasing 'bootloader'                               OKAY [  3.601s]
 Finished. Total time: 3.613s
-$ fastboot erase bootenv
+fastboot erase bootenv
 fastboot erase bootenv
 Erasing 'bootenv'                                  OKAY [  0.097s]
 Finished. Total time: 0.110s
 ```
-Now erase the eMMC user partition from offset 0:
+7] Now erase the eMMC user partition from offset 0:
 ```
 fastboot erase 0
 Erasing '0'                                        OKAY [ 17.574s]
