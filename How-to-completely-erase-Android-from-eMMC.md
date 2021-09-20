@@ -1,4 +1,5 @@
 1] Hold the USB Boot button and connect Zero to Linux PC.
+
 2] Release the USB Boot button.
 
 lsusb should show the followling VID/PID:
