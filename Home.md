@@ -1,4 +1,7 @@
 # Welcome to the RadxaZero Experiments wiki!
+This is mainly for my reference, to put instructions all in one place until the wiki is fleshed out. Some useful links (that I've grabbed bits from):
+
+Credit also is due to the following people and the instructions & advice they have shared on the [Radxa Forum](https://forum.radxa.com/c/zero) and [Discord](https://rock.sh/go).
 
 ## Index
 * Radxa Zero firmware installation/update
