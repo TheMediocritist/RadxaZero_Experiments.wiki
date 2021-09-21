@@ -19,7 +19,7 @@ Credit also is due to the following people and the instructions & advice they ha
 * * [How to completely erase Android from eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-completely-erase-Android-from-eMMC)
 * * [How to install bootloader on wiped eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-boot-loader-on-a-wiped-eMMC)
 * * [How to install Android on eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-Android-on-eMMC)
-* * Write images to eMMC from PC
+* * [How to write disk image to eMMC from PC (linux)](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-write-disk-images-to-eMMC-from-PC-(linux))
 * * Write bootloader to eMMC
 * * Write bootloader to SD Card (Board with no eMMC)
 * * Make a bootable SD card image (eMMC)
