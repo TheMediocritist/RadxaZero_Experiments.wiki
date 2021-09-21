@@ -53,7 +53,7 @@ Note: at time of writing, Radxa have been testing alternative builds of u-boot. 
 
 2] Write the u-boot.bin to eMMC:
 ```
-sudo dd if=u-boot.bin of=/dev/sdx of=/dev/sdx bs=512 seek=1
+sudo dd if=u-boot.bin of=/dev/sdx bs=512 seek=1
 ```
 3] Unplug and plug USB C, Zero should boot into linux from the eMMC.
 
