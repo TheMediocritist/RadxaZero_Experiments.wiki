@@ -44,16 +44,17 @@ sudo dd if=Twister-OS_Armbian_Focal_20.10_xfce-rockpi-zero-beta2.img of=/dev/sda
 ```
 At this point, you will _probably_ still need to install the bootloader.
 
-6] Download u-boot.bin:
+## How to install bootloader to eMMC from PC (linux)
+1] Download u-boot.bin:
 ```
 wget https://dl.radxa.com/zero/images/loader/u-boot.bin
 ```
 Note: at time of writing, Radxa have been testing alternative builds of u-boot. Check [here](https://dl.radxa.com/zero/images/loader/) to see if there is a newer version.
 
-7] Write the u-boot.bin to eMMC:
+2] Write the u-boot.bin to eMMC:
 ```
 sudo dd if=u-boot.bin of=/dev/sdx of=/dev/sdx bs=512 seek=1
 ```
-8] Unplug and plug USB C, Zero should boot into linux from the eMMC.
+3] Unplug and plug USB C, Zero should boot into linux from the eMMC.
 
 **Note: Some distros might take a few minutes to boot the first time while they expand their filesystem. If it doesn't seem to be working, leave it for ten minutes before assuming it failed.**
