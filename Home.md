@@ -8,7 +8,11 @@ This is mainly for my reference, to put instructions all in one place until the 
 Credit also is due to the following people and the instructions & advice they have shared on the [Radxa Forum](https://forum.radxa.com/c/zero) and [Discord](https://rock.sh/go):
 @jack, @spikerguy, @stuartiannaylor, @neonfetch, @monkaBlyat & more.
 
-**WARNING: IF YOU BLINDLY FOLLOW ANY OF THESE INSTRUCTIONS AND ACCIDENTALLY DESTROY YOUR STUFF (OR TURN YOUR ZERO SENTIENT OR WHATEVER), YOU SHOULD HAVE KNOWN BETTER THAN TO COPY SOMEBODY WHO CLEARLY DOESN'T KNOW WHAT HE'S DOING! YOU HAVE BEEN WARNED!**
+**WARNING: IF YOU BLINDLY FOLLOW ANY OF THESE INSTRUCTIONS AND ACCIDENTALLY DESTROY YOUR STUFF (OR TURN YOUR ZERO SENTIENT OR WHATEVER), YOU SHOULD HAVE KNOWN BETTER THAN TO COPY SOMEBODY WHO CLEARLY DOESN'T KNOW WHAT HE'S DOING!** 
+
+**NOTHING HERE HAS BEEN ENDORSED BY THE RADXA TEAM, OR BY THE PEOPLE CREDITED ABOVE**
+
+**YOU HAVE BEEN WARNED! PROCEED ENTIRELY AT YOUR OWN RISK**
 
 ## Index
 * Radxa Zero firmware installation/update
