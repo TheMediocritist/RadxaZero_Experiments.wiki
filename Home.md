@@ -17,7 +17,7 @@ Credit also is due to the following people and the instructions & advice they ha
 ## Index
 * Radxa Zero firmware installation/update
 * * [How to completely erase Android from eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-completely-erase-Android-from-eMMC)
-* * How to install boot loader on a wiped eMMC
+* * [How to install bootloader on wiped eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-boot-loader-on-a-wiped-eMMC)
 * * How to install Android on eMMC
 * * Write images to eMMC from PC
 * * Write bootloader to eMMC
