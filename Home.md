@@ -15,17 +15,17 @@ Credit also is due to the following people and the instructions & advice they ha
 **YOU HAVE BEEN WARNED! PROCEED ENTIRELY AT YOUR OWN RISK!**
 
 ## Index
-* Radxa Zero firmware installation/update
-* * [How to completely erase Android from eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-completely-erase-Android-from-eMMC)
-* * [How to install bootloader on wiped eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-boot-loader-on-a-wiped-eMMC)
-* * [How to install Android on eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-Android-on-eMMC)
-* * [How to write disk image to eMMC from PC (linux)](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-write-disk-images-to-eMMC-from-PC-(linux))
-* * [How to write bootloader to eMMC from PC (linux)](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-write-disk-images-to-eMMC-from-PC-(linux)#how-to-install-bootloader-to-emmc-from-pc-linux)
-* * Write bootloader to SD Card (Board with no eMMC)
-* * Make a bootable SD card image (eMMC)
-* Dealing with non-standard HDMI displays
-* * Edit display EDID binary files
-* * For X based linux
+### Radxa Zero firmware installation/update
+* [How to completely erase Android from eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-completely-erase-Android-from-eMMC)
+* [How to install bootloader on wiped eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-boot-loader-on-a-wiped-eMMC)
+* [How to install Android on eMMC](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-install-Android-on-eMMC)
+* [How to write disk image to eMMC from PC (linux)](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-write-disk-images-to-eMMC-from-PC-(linux))
+* [How to write bootloader to eMMC from PC (linux)](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/How-to-write-disk-images-to-eMMC-from-PC-(linux)#how-to-install-bootloader-to-emmc-from-pc-linux)
+* Write bootloader to SD Card (Board with no eMMC)
+* Make a bootable SD card image (eMMC)
+### Dealing with non-standard HDMI displays
+* Edit display EDID binary files
+* For X based linux
 
-Other
-* * [Fix wifi on Manjaro images](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/Fix-wifi-on-Manjaro-images)
+### Other
+* [Fix wifi on Manjaro images](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/Fix-wifi-on-Manjaro-images)
