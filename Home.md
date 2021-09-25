@@ -26,3 +26,6 @@ Credit also is due to the following people and the instructions & advice they ha
 * Dealing with non-standard HDMI displays
 * * Edit display EDID binary files
 * * For X based linux
+
+Other
+* * [Fix wifi on Manjaro images](https://github.com/TheMediocritist/RadxaZero_Experiments/wiki/Fix-wifi-on-Manjaro-images)
