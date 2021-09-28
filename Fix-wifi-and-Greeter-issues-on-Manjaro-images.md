@@ -13,6 +13,7 @@ sudo reboot now
 ```
 
 This should give you wifi
+**NOTE: I TRIED THIS TWICE AND IT DOESN'T WORK FOR ME!!!**
 
 ### Fix [FAILED] Failed to start Greeter daemon error
 1. Ctrl+Alt+F1 (or similar) to get to text login.
