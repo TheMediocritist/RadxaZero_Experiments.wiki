@@ -73,3 +73,14 @@ Erasing '0'                                        OKAY [ 17.574s]
 Finished. Total time: 17.586s
 ```
 The eMMC is completely wiped now, unplug and plug the USB C cable. Insert a bootable uSD card, the Zero should boot from it.
+
+
+Bonus erase method:
+```
+sudo fastboot flashing unlock_critical
+sudo fastboot flashing unlock
+sudo fastboot erase bootloader
+sudo fastboot erase bootloader-boot0
+sudo fastboot erase bootloader-boot1
+
+```
