@@ -1,3 +1,7 @@
+Why would I want to do this?
+
+Because Sway is awesome, but modeline support was only introduced recently and has not made it into a release yet. So I'll build from source so I can use weird resolution displays with dodgy EDIDs.
+
 Download and install from AUR:
 ```
 git clone https://aur.archlinux.org/wlroots-git.git
